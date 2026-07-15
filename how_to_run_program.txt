@@ -1,0 +1,14 @@
+# Install requirements
+pip install -r requirements.txt
+
+# Run the system with default settings
+python main.py
+
+# Run with specific dataset
+python main.py --dataset 20newsgroups
+
+# Run with specific models
+python main.py --models "Logistic Regression" "XGBoost" "Random Forest"
+
+# Run scenario testing
+python main.py --scenarios 100 500 1000 2000
